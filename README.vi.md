@@ -2,6 +2,13 @@
 
 > Phiên bản `0.3.0`, chưa phát hành. Bản tiếng Anh: [README.md](README.md).
 
+## Bắt đầu trong hệ OpcOS
+
+- **Khi cài tích hợp trong OpcOS:** Đọc và tuân thủ quy tắc OpcOS; thư mục trạm phân giải tự động qua `OPCOS_WORKSPACES` và `workspace.station.json` (`ws-resolve`), tách hẳn dữ liệu khỏi mã nguồn.
+- **Khi cài riêng lẻ (không có OpcOS):** Bỏ qua phần OpcOS, chỉ đọc và làm theo [INSTALL.md](INSTALL.md) cùng cấu trúc trạm độc lập của chính repo này.
+
+[Hướng dẫn chi tiết](INSTALL.md) · [Vai trò hệ sinh thái](ECOSYSTEM.md) · [Tìm hiểu OpcOS](https://opc-os.one/)
+
 ## Đây là gì
 
 Prototype hỗ trợ khách hàng chạy cục bộ, kết quả xác định, dành cho ca hỗ trợ **tổng hợp**. Công cụ kiểm ba file JSON
