@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "repo_key": "agent-customer-team",
+  "station_env": "WS_AGENT_CUSTOMER_TEAM",
+  "area_id": "customer_workspace",
+  "station_kind": "department",
+  "clients": true,
+  "slots": {
+    "portfolio": {"path": "01_CUSTOMER_PORTFOLIO"},
+    "onboarding": {"path": "02_CUSTOMER_ONBOARD"},
+    "support": {"path": "03_CUSTOMER_SUPPORT"},
+    "retention": {"path": "04_CUSTOMER_RETENTION"},
+    "churn": {"path": "05_CUSTOMER_CHURN"},
+    "training": {"path": "06_CUSTOMER_TRAINING"},
+    "feedback": {"path": "07_CUSTOMER_FEEDBACK"},
+    "analytics": {"path": "08_CUSTOMER_ANALYTICS"},
+    "meetings": {"path": "99_MEETING_NOTES"},
+    "state": {"path": ".station"}
+  },
+  "standalone_scaffold": [
+    "01_CUSTOMER_PORTFOLIO",
+    "02_CUSTOMER_ONBOARD",
+    "03_CUSTOMER_SUPPORT",
+    "04_CUSTOMER_RETENTION",
+    "05_CUSTOMER_CHURN",
+    "06_CUSTOMER_TRAINING",
+    "07_CUSTOMER_FEEDBACK",
+    "08_CUSTOMER_ANALYTICS",
+    "99_MEETING_NOTES"
+  ]
+}

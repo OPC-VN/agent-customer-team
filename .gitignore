@@ -18,6 +18,8 @@ output/
 auth.json
 oauth_creds.json
 .tmp/
+workspaces/
+runtime/
 .claude/
 evals/results/
 evals-behavior/results/

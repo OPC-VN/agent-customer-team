@@ -1,11 +1,26 @@
 # agent-customer-team
 
-> Phiên bản `0.3.0`, chưa phát hành. Bản tiếng Anh: [README.md](README.md).
+> Phiên bản `0.4.0`, chưa phát hành. Bản tiếng Anh: [README.md](README.md).
 
 ## Bắt đầu trong hệ OpcOS
 
-- **Khi cài tích hợp trong OpcOS:** Đọc và tuân thủ quy tắc OpcOS; thư mục trạm phân giải tự động qua `OPCOS_WORKSPACES` và `workspace.station.json` (`ws-resolve`), tách hẳn dữ liệu khỏi mã nguồn.
-- **Khi cài riêng lẻ (không có OpcOS):** Bỏ qua phần OpcOS, chỉ đọc và làm theo [INSTALL.md](INSTALL.md) cùng cấu trúc trạm độc lập của chính repo này.
+Chạy các lệnh dưới đây từ gốc plugin. Bộ phân giải tra [workspace.station.json](workspace.station.json)
+để tìm thư mục. CLI phân loại vẫn chỉ in JSON ra stdout, không ghi tệp.
+
+- **Khi cài tích hợp trong OpcOS** — Nếu đã đặt `OPCOS_ROOT` hoặc `OPCOS_WORKSPACES`, chạy
+  `python scripts/station_resolve.py slot support` để tìm thư mục có sẵn trong phòng `05_CUSTOMER`.
+- **Khi cài riêng lẻ (không có OpcOS)** — Làm theo [INSTALL.md](INSTALL.md). Chạy
+  `python scripts/station_resolve.py slot support --station "<đường tuyệt đối tới trạm>" --ensure`
+  để tạo thư mục nếu thiếu. Có thể đặt `WS_AGENT_CUSTOMER_TEAM` bằng đường đó để bỏ qua `--station`.
+
+Chỉ lưu kết quả tổng hợp khi người dùng yêu cầu. Với ca riêng của một khách, thêm `--client demo-client`
+và thay `demo-client` bằng mã khách được chỉ định. Lệnh tra thư mục chỉ tạo thư mục còn thiếu khi có `--ensure`.
+
+| Công việc | Các ô thư mục (slot) |
+|---|---|
+| Vòng đời khách hàng | `portfolio`, `onboarding`, `support`, `retention`, `churn` |
+| Đào tạo và phân tích | `training`, `feedback`, `analytics` |
+| Biên bản họp và trạng thái trạm | `meetings`, `state` |
 
 [Hướng dẫn chi tiết](INSTALL.md) · [Vai trò hệ sinh thái](ECOSYSTEM.md) · [Tìm hiểu OpcOS](https://opc-os.one/)
 
