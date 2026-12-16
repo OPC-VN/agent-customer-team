@@ -1,11 +1,26 @@
 # agent-customer-team
 
-> Version `0.3.0`, not released. Vietnamese version: [README.vi.md](README.vi.md).
+> Version `0.4.0`, not released. Vietnamese version: [README.vi.md](README.vi.md).
 
 ## Get started in the OpcOS ecosystem
 
-- **Integrated in OpcOS:** Follow OpcOS workspace rules; the working station resolves automatically via `OPCOS_WORKSPACES` and `workspace.station.json` (`ws-resolve`), keeping all working data outside the repository.
-- **Standalone (without OpcOS):** Ignore OpcOS integration and follow [INSTALL.md](INSTALL.md); runtime dependencies and station outputs stay self-contained under your own local station folder.
+Run these commands from the plugin root. The resolver uses [workspace.station.json](workspace.station.json)
+to find a directory. The support CLI still prints JSON to stdout and writes no files.
+
+- **Integrated in OpcOS** — With `OPCOS_ROOT` or `OPCOS_WORKSPACES` configured, run
+  `python scripts/station_resolve.py slot support` to look up the existing directory in `05_CUSTOMER`.
+- **Standalone (without OpcOS)** — Follow [INSTALL.md](INSTALL.md). Run
+  `python scripts/station_resolve.py slot support --station "<absolute station path>" --ensure`
+  to create the directory if missing. Set `WS_AGENT_CUSTOMER_TEAM` to that path to omit `--station`.
+
+Only save synthetic results on request. For a client-specific case, add `--client demo-client` using the
+requested client ID. The resolver creates missing slot directories only with `--ensure`.
+
+| Work | Slots |
+|---|---|
+| Customer lifecycle | `portfolio`, `onboarding`, `support`, `retention`, `churn` |
+| Training and insights | `training`, `feedback`, `analytics` |
+| Meeting notes and station state | `meetings`, `state` |
 
 [User guide](INSTALL.md) · [Ecosystem role](ECOSYSTEM.md) · [Explore OpcOS](https://opc-os.one/)
 

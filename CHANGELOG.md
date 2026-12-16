@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.0
+
+Chưa phát hành.
+
+### Thêm
+
+- Khai báo trạm phiên bản 2 cho phòng `05_CUSTOMER` và lệnh `scripts/station_resolve.py` để tìm thư mục
+  theo nhóm công việc hoặc theo khách trong OpcOS và khi dùng độc lập.
+- Hướng dẫn lưu kết quả tổng hợp vào `support` khi người dùng yêu cầu. CLI phân loại vẫn chỉ in JSON ra stdout.
+
 ## 0.3.0
 
 Chưa phát hành.
