@@ -1,6 +1,6 @@
 # agent-customer-team
 
-> Phiên bản `0.4.0`, chưa phát hành. Bản tiếng Anh: [README.md](README.md).
+> Phiên bản `0.4.1`, chưa phát hành. Bản tiếng Anh: [README.md](README.md).
 
 ## Bắt đầu trong hệ OpcOS
 
