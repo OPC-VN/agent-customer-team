@@ -1,6 +1,6 @@
 # agent-customer-team
 
-> Version `0.4.0`, not released. Vietnamese version: [README.vi.md](README.vi.md).
+> Version `0.4.1`, not released. Vietnamese version: [README.vi.md](README.vi.md).
 
 ## Get started in the OpcOS ecosystem
 

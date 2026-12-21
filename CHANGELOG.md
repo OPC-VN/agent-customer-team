@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.1 — 2026-12-21
+
+### Sửa
+
+- Đồng bộ khuôn `scripts/station_resolve.py` từ create-repo (OpcOS SPR-232): `--help` không vỡ khi console không UTF-8; `studio.local.json#station` nhận đường tương đối (giải theo gốc repo) và `~`; API trong tiến trình có `ignore_station_env`.
+
 ## 0.4.0
 
 Chưa phát hành.
